@@ -56,3 +56,7 @@ No se suben al repositorio el programa compilado (`build/`), el instalador (va e
 - [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0): sensores.
 - [PawnIO](https://pawnio.eu): driver de acceso al hardware.
 - OmenMon y el driver `hp-wmi` de Linux: información de la interfaz WMI del BIOS HP.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia MIT. Consulta [`LICENSE`](LICENSE).
