@@ -1,3 +1,5 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # Tablas ACPI del HP OMEN 15 (placa 8EDD)
 
 ## Qué son

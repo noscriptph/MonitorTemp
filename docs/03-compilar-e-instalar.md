@@ -1,3 +1,5 @@
+[← Índice de la documentación](LEEME.md) · [Manual de uso](../MANUAL.md)
+
 # Compilar e instalar
 
 ## Requisitos para compilar
@@ -58,16 +60,16 @@ Desde Configuración > Aplicaciones > Monitor de Temperaturas, con `DESINSTALAR.
 ```
 MonitorTemp\
 ├─ README.md              resumen y leyenda del indicador
-├─ MonitorTemp-Setup.exe instalador / actualizador (un solo archivo)
+├─ MonitorTemp-Setup.exe instalador (lo genera COMPILAR.bat; se publica en Releases, no en el repositorio)
 ├─ INSTALAR.bat / instalar.ps1 (alternativo)
 ├─ instalador\            código del instalador
 ├─ DESINSTALAR.bat / desinstalar.ps1
 ├─ COMPILAR.bat
 ├─ MonitorTemp.sln        para abrir en Visual Studio / VS Code
 ├─ src\                   código fuente (ver docs\02-codigo-fuente.md)
-├─ build\                 programa compilado, listo para instalar
+├─ build\                 programa compilado (lo genera COMPILAR.bat; no se sube a GitHub)
 ├─ icons\app.ico
 ├─ herramientas\generar_icono.py   genera el ícono (Python + Pillow)
 ├─ docs\                  esta documentación
-└─ diagnostico\           capturas del analizador USB-C
+└─ diagnostico\           capturas del analizador USB-C (datos del equipo; no se suben)
 ```

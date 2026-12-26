@@ -1,3 +1,5 @@
+[← Inicio (README)](../README.md) · [Manual de uso](../MANUAL.md)
+
 # Documentación de MonitorTemp
 
 Índice de toda la documentación del proyecto. Cada documento explica una parte: qué es, cómo funciona y en qué archivo del código está.
@@ -9,6 +11,7 @@
 | [02-codigo-fuente.md](02-codigo-fuente.md) | Cada archivo de `src/`, archivo por archivo: clases, métodos y qué hace cada uno |
 | [03-compilar-e-instalar.md](03-compilar-e-instalar.md) | Cómo compilar (en Windows o Linux), qué hace el instalador y qué deja en el sistema |
 | [04-configuracion-y-archivos.md](04-configuracion-y-archivos.md) | Todas las opciones de `config.ini`, el registro de eventos y cada archivo o clave que el programa toca en Windows |
+| [06-comportamiento.md](06-comportamiento.md) | **Por qué existe la app y qué hace en cada situación**: tapa, suspensión, Bluetooth, despertar solo, sobretemperatura, alarma, ventiladores, indicador, batería e instalación |
 | [05-diagnostico-usbc.md](05-diagnostico-usbc.md) | El analizador de carga USB-C: qué captura, cómo leer cada archivo de `diagnostico\` |
 
 ## APIs internas del PC (`apis/`)

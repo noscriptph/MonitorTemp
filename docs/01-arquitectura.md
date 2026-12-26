@@ -1,3 +1,5 @@
+[← Índice de la documentación](LEEME.md) · [Manual de uso](../MANUAL.md)
+
 # Arquitectura de MonitorTemp
 
 ## Vista general

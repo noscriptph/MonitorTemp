@@ -1,3 +1,5 @@
+[← Índice de la documentación](LEEME.md) · [Manual de uso](../MANUAL.md)
+
 # Configuración y archivos
 
 ## `%APPDATA%\MonitorTemp\config.ini`

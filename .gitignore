@@ -1,4 +1,17 @@
+# Compilación (se genera con COMPILAR.bat)
 bin/
 obj/
+*.pdb
+build/
 instalador/payload.zip
 instalador/salida/
+
+# Instalador: se publica en GitHub Releases, no en el repositorio
+MonitorTemp-Setup.exe
+*.old-*
+
+# Datos de este equipo (capturas del analizador USB-C: números de serie, tablas del firmware)
+diagnostico/
+
+# Archivos retirados
+docs/_to_delete/

@@ -1,3 +1,5 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # API interna: batería de dispositivos Bluetooth
 
 ## De dónde saca Windows el % de batería

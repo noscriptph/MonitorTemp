@@ -1,3 +1,5 @@
+[← Índice de la documentación](LEEME.md) · [Manual de uso](../MANUAL.md)
+
 # Código fuente (`src/`)
 
 Lenguaje C#, .NET Framework 4.8, WinForms, x64. Unas 2500 líneas en 9 archivos.
@@ -14,7 +16,6 @@ Lenguaje C#, .NET Framework 4.8, WinForms, x64. Unas 2500 líneas en 9 archivos.
 | `PowerTools.cs` | 120 | Bluetooth on/off, permisos de despertar, monitor externo, suspender |
 | `DiagCharger.cs` | 250 | Analizador USB-C: captura del BIOS, EC, UCSI y tablas ACPI |
 | `AlarmAudio.cs` | 230 | Alarma en los parlantes del PC: elige la salida interna, fija el volumen y lo restaura (Core Audio + waveOut) |
-| `Capturas.cs` | 140 | Capturas para el manual: fotografía el indicador, los menús, la ventana de sensores y el instalador |
 | `BtDevices.cs` | 230 | Dispositivos Bluetooth: conexión (WinRT), % de batería (SetupAPI y GATT), historial |
 | `PowerLog.cs` | 130 | Registro de energía en CSV, aprendizaje del consumo "resto" y resumen de la última hora |
 | `Config.cs` | 95 | Configuración (`config.ini`) y registro de eventos (`registro.log`) |

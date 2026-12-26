@@ -1,3 +1,5 @@
+[← Índice de la documentación](LEEME.md) · [Manual de uso](../MANUAL.md)
+
 # Analizador de carga USB-C / Power Delivery
 
 Se abre en el menú, con **Analizador de carga USB-C / Power Delivery…**. Muestra una barra de progreso mientras lee y al final una tabla con los resultados. Además guarda una captura completa en:
@@ -20,7 +22,7 @@ La **etiqueta** se elige sola según lo que detecta: `bateria` (sin cargador), `
 | Archivo | Contenido | Cómo leerlo |
 |---|---|---|
 | `resumen.txt` | todo lo anterior en texto, con los campos ya decodificados | abrir con el Bloc de notas |
-| `bios_bateria_7.txt` | 128 bytes de `GBTI` en hexadecimal | formato en [apis/hp-bios-wmi.md](apis/hp-bios-wmi.md#gbti) |
+| `bios_bateria_7.txt` | 128 bytes de `GBTI` en hexadecimal | formato en [apis/hp-bios-wmi.md](apis/hp-bios-wmi.md#gbti-batería) |
 | `bios_sistema_28.txt` | 128 bytes del comando 0x28 (datos de diseño del sistema) | crudo, de referencia |
 | `ec.bin` | los 256 bytes del EC (binario) | editor hexadecimal, o para comparar capturas |
 | `ec.txt` | los mismos 256 bytes en tabla 16 × 16 | fila = decena hex, columna = unidad. Ej.: fila `90`, columna `8` = registro 0x98 |
@@ -41,6 +43,8 @@ La **etiqueta** se elige sola según lo que detecta: `bateria` (sin cargador), `
 | `PCHT` | EC 0xE3 | temperatura del chipset (PCH) |
 
 ## Capturas existentes
+Están en la carpeta `diagnostico\` del equipo. No se suben a GitHub, porque tienen números de serie y tablas del firmware de este notebook.
+
 | Carpeta | Cargador | Resultado |
 |---|---|---|
 | `2026-12-15_004246_usbc` | USB-C | GADS = 5, batería +21,5 W (15 766 mV × 1 361 mA), 46 %, RPWR = 1, ADID = 1, PDAD = 1, PDAL = 1. UCSI presente. **Completa.** |

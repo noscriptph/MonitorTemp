@@ -4,6 +4,8 @@ Muestra junto al reloj de Windows la temperatura de cada componente, la velocida
 
 ![Indicador](docs/img/indicador.png)
 
+**Por qué existe:** el notebook despertaba solo dentro de la mochila (un mouse Bluetooth lo despertaba con la tapa cerrada) y se calentaba sin que nadie lo notara. Además, el Administrador de tareas no muestra temperaturas. Esta app resuelve las dos cosas y muestra qué pasa con la energía. Todos los casos en que actúa sola están en [docs/06-comportamiento.md](docs/06-comportamiento.md).
+
 **Contenido**
 1. [Instalar, actualizar y desinstalar](#1-instalar-actualizar-y-desinstalar)
 2. [El indicador](#2-el-indicador)
@@ -28,7 +30,7 @@ Muestra junto al reloj de Windows la temperatura de cada componente, la velocida
 - Lo propio de HP (ventiladores, sensor OMEN, datos del cargador y de la batería) funciona en notebooks HP/OMEN. En otros equipos esas opciones no aparecen, y el resto funciona igual.
 
 ### Instalar o actualizar
-Ejecuta **`MonitorTemp-Setup.exe`**. Muestra la versión instalada y la nueva, y ofrece **Instalar**, **Actualizar** o **Reinstalar**.
+Descarga **`MonitorTemp-Setup.exe`** desde la página **Releases** del repositorio (o compílalo con `COMPILAR.bat`) y ejecútalo. Muestra la versión instalada y la nueva, y ofrece **Instalar**, **Actualizar** o **Reinstalar**.
 
 ![Instalador](docs/img/instalador.png)
 
@@ -128,7 +130,7 @@ Cada opción explica qué hace al dejar el mouse encima.
 | **Alarma** | Volumen, duración, salida de audio y prueba (ver sección 7) |
 | **Indicador** | Tamaño, transparencia, qué filas mostrar, red en bits o bytes, clics que atraviesan, posición |
 | **Ver sensores...** | Ventana con todos los datos |
-| **Herramientas** | Analizador USB-C, registros, capturas para el manual |
+| **Herramientas** | Analizador USB-C y registros |
 | **Iniciar con Windows** | Activa o desactiva el inicio automático |
 | **Salir** | Cierra la app (deja el Bluetooth y los ventiladores como estaban) |
 
@@ -169,7 +171,6 @@ Cada opción explica qué hace al dejar el mouse encima.
 | Analizador USB-C... | Lee el cargador, la batería, el controlador embebido (EC) y las tablas del firmware, y guarda una captura. Muestra una barra de progreso y después los resultados. |
 | Registro de eventos | Abre `registro.log` (tapa, suspensión, Bluetooth, alarmas, errores) |
 | Registro de energía | Activa o desactiva el CSV de energía cada 10 s |
-| Capturas para el manual | Toma las imágenes de este manual (`docs\img`) |
 | Carpeta de registros | Abre `%APPDATA%\MonitorTemp` |
 
 ---
@@ -278,13 +279,23 @@ Requiere el .NET SDK 8 o superior: `winget install Microsoft.DotNet.SDK.8`.
 | `dotnet publish src\MonitorTemp.csproj -c Release -o build` | Solo el programa |
 
 ### Subir a GitHub
+El `.gitignore` deja fuera el programa compilado, el instalador y las capturas del analizador.
 ```
 git init
 git add .
-git commit -m "MonitorTemp"
+git commit -m "MonitorTemp 1.13.4"
 gh repo create MonitorTemp --private --source . --push
+gh release create v1.13.4 MonitorTemp-Setup.exe --title "MonitorTemp 1.13.4" --notes "Ver docs/historial/versiones.md"
 ```
-Para las siguientes actualizaciones: `git add .`, luego `git commit -m "descripción"` y `git push`.
+El último comando publica el instalador en **Releases**, que es desde donde se descarga.
+
+Para las siguientes versiones:
+```
+git add .
+git commit -m "descripción"
+git push
+gh release create vX.Y.Z MonitorTemp-Setup.exe --title "MonitorTemp X.Y.Z" --notes "cambios"
+```
 
 ---
 

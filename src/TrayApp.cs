@@ -626,7 +626,7 @@ namespace MonitorTemp
                 rows.Add(new[] { "Batería", bios.Available ? "BIOS HP" : "Windows", "Entra a la batería", bat.Charging ? $"+{bat.ChargeW:0.0} W" : "0 W" });
                 rows.Add(new[] { "Batería", bios.Available ? "BIOS HP" : "Windows", "Sale de la batería", bat.Discharging ? $"-{bat.DischargeW:0.0} W" : "0 W" });
                 foreach (var d in batDetails)
-                    rows.Add(new[] { "Batería", "BIOS HP", d[0], Capturas.Privado && (d[0] == "Número de serie" || d[0] == "Etiqueta CT") ? "(oculto)" : d[1] });
+                    rows.Add(new[] { "Batería", "BIOS HP", d[0], d[1] });
             }
             // Cargador
             rows.Add(new[] { "Cargador", "Windows", "Conectado", bat.OnAc ? "Sí" : "No" });
@@ -890,14 +890,6 @@ namespace MonitorTemp
             tools.DropDownItems.Add(lg);
             var pl = Check("Registro de energía", cfg.PowerLog, v => cfg.PowerLog = v); pl.ToolTipText = "CSV cada 10 s: batería, consumo y entrada del cargador.";
             tools.DropDownItems.Add(pl);
-            var cap = new ToolStripMenuItem("Capturas para el manual") { ToolTipText = "Fotografía el indicador, los menús, la ventana de sensores y el instalador, y guarda PNG en docs\\img del repositorio. Tarda ~30 s: no uses el mouse mientras tanto." };
-            cap.Click += async (s, e) =>
-            {
-                await System.Threading.Tasks.Task.Delay(700);
-                await Capturas.Run(widget, tray.ContextMenuStrip, BuildMenu, () => { ShowSensors(); return formSensores; },
-                    msg => tray.ShowBalloonTip(5000, "Capturas listas", msg, ToolTipIcon.Info));
-            };
-            tools.DropDownItems.Add(cap);
             var po = new ToolStripMenuItem("Carpeta de registros"); po.Click += (s, e) => { try { Process.Start("explorer.exe", "\"" + Config.Dir + "\""); } catch { } };
             tools.DropDownItems.Add(po);
             m.Items.Add(tools);

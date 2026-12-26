@@ -1,3 +1,5 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # API interna: BIOS HP por WMI
 
 Es la interfaz que usan OMEN Gaming Hub y HP Command Center para hablar con el firmware. **HP no la documenta.** Lo que sigue sale de tres fuentes:
@@ -77,7 +79,7 @@ Method (GSAS) → Buffer { GADS, 0xAE, 0x00, ADPW }
 
 `ADPW` = potencia del adaptador en W. En otra parte del firmware se compara `ADPW >= 0x38` (56 W) para decidir si alcanza.
 
-### GBTI: batería {#gbti}
+### GBTI: batería
 128 bytes, little-endian. Formato confirmado con la batería de este equipo:
 | Offset | Tipo | Campo | Ejemplo real |
 |---|---|---|---|

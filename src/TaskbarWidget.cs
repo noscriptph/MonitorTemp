@@ -90,7 +90,7 @@ namespace MonitorTemp
             bool over = GetWindowRect(Handle, out var wr) && c.X >= wr.L && c.X < wr.R && c.Y >= wr.T && c.Y < wr.B;
             bool wantTransparent = ClickThrough && !dragging && !(ctrl && over);
             // Flotando sobre las ventanas: con el mouse encima (sin Ctrl) se vuelve casi invisible para leer lo de abajo
-            bool dim = HoverAlpha > 0 && over && !ctrl && !dragging && (Floating || CustomPos.HasValue) && !Capturas.Privado;
+            bool dim = HoverAlpha > 0 && over && !ctrl && !dragging && (Floating || CustomPos.HasValue);
             if (dim != dimNow) { dimNow = dim; SetAlphaOnly(); if (dim) tip.Hide(this); }
             if (wantTransparent == transparentNow) return;
             transparentNow = wantTransparent;
@@ -126,19 +126,6 @@ namespace MonitorTemp
             string t = HoverText();
             if (!string.IsNullOrEmpty(t)) tip.Show(t, this, e.X + 12, -8 - 20 * t.Split((char)10).Length, 30000);
         }
-        // Para las capturas del manual: mostrar la leyenda sin mouse encima y saber dónde quedó
-        Rectangle legendRect;
-        public void ShowLegendNow()
-        {
-            string t = HoverText?.Invoke(); if (string.IsNullOrEmpty(t)) return;
-            int lines = t.Split((char)10).Length, y = -8 - 20 * lines;
-            tip.Show(t, this, 12, y, 30000);
-            var sz = TextRenderer.MeasureText(t, SystemFonts.StatusFont);
-            var p = PointToScreen(new Point(12, y));
-            legendRect = new Rectangle(p.X - 4, p.Y - 4, sz.Width + 24, sz.Height + 20);
-        }
-        public Rectangle LegendBounds() => legendRect;
-        public void HideLegend() { tip.Hide(this); legendRect = Rectangle.Empty; }
 
         protected override void OnMouseLeave(EventArgs e) { base.OnMouseLeave(e); tip.Hide(this); lastTip = DateTime.MinValue; }
         readonly Timer keeper = new Timer { Interval = 1000 };
@@ -497,12 +484,9 @@ namespace MonitorTemp
             }
         }
 
-        Bitmap lastBmp;
-        public Bitmap LastBitmap() { lock (this) return lastBmp == null ? null : (Bitmap)lastBmp.Clone(); }   // para las capturas del manual
 
         void Apply(Bitmap bmp, int x, int y)
         {
-            lock (this) { lastBmp?.Dispose(); lastBmp = (Bitmap)bmp.Clone(); }
             if (CustomPos.HasValue)
             {
                 // posición elegida arrastrando, siempre dentro de alguna pantalla

@@ -1,3 +1,5 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # API interna: sensores (LibreHardwareMonitorLib + PawnIO)
 
 ## Por qué el Administrador de tareas no muestra temperaturas

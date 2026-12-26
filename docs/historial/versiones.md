@@ -1,6 +1,11 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # Historial de versiones
 
 La más nueva primero. La leyenda vigente del indicador está en el README principal.
+
+## Versión 1.13.4
+- Se quitó la herramienta "Capturas para el manual"; ya cumplió su función: las imágenes quedaron en `docs/img`.
 
 ## Versión 1.13.3
 - La imagen de la leyenda para el manual se dibuja con el mismo texto de la ayuda emergente (la ventana de ayuda de Windows no se podía capturar).

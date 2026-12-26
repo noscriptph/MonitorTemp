@@ -8,7 +8,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>../icons/app.ico</ApplicationIcon>
     <LangVersion>latest</LangVersion>
-    <Version>1.13.3</Version>
+    <Version>1.13.4</Version>
     <Product>Monitor de Temperaturas - Instalador</Product>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
   </PropertyGroup>

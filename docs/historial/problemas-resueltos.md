@@ -1,3 +1,5 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # Problemas encontrados y cómo se resolvieron
 
 Cada problema tiene su síntoma, la causa y la solución. Antes de cambiar algo, conviene revisar esta lista para no repetir un error.

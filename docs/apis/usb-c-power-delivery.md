@@ -1,3 +1,5 @@
+[← Índice de la documentación](../LEEME.md) · [Manual de uso](../../MANUAL.md)
+
 # Investigación: USB-C y Power Delivery en Windows
 
 ## Pregunta
