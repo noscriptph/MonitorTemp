@@ -25,7 +25,7 @@ App para Windows que muestra junto al reloj la temperatura de cada componente, l
 | **Instalador** | Un solo `.exe`: instala o actualiza aunque la app esté abierta |
 
 ## Instalar
-Descarga **`MonitorTemp-Setup.exe`** desde [Releases](../../releases/latest), ejecútalo y presiona **Instalar** o **Actualizar**. Requiere Windows 10/11 de 64 bits y permiso de administrador (se pide una vez). Detalles en el [manual](MANUAL.md#1-instalar-actualizar-y-desinstalar).
+Descarga **`MonitorTemp-Setup.exe`** desde [Releases](https://github.com/noscriptph/MonitorTemp/releases/latest), ejecútalo y presiona **Instalar** o **Actualizar**. Requiere Windows 10/11 de 64 bits y permiso de administrador (se pide una vez). Detalles en el [manual](MANUAL.md#1-instalar-actualizar-y-desinstalar).
 
 Desde el código: `COMPILAR.bat` genera `MonitorTemp-Setup.exe` en la carpeta del proyecto.
 
